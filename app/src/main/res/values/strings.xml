@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">limonadinha</string>
+
+    <string name="lemon_select">Toque na árvore de limões para pegar um limão.</string>
+    <string name="lemon_squeeze">Continue tocando no limão para espremer!</string>
+    <string name="lemon_drink">Toque na limonada para beber.</string>
+    <string name="lemon_empty_glass">Toque no copo vazio para começar de novo.</string>
+
+    <string name="lemon_tree_content_description">Árvore de limões</string>
+    <string name="lemon_content_description">Limão</string>
+    <string name="lemonade_content_description">Copo de limonada</string>
+    <string name="empty_glass_content_description">Copo vazio</string>
+</resources>
